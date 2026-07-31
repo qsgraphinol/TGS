@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TGS — Concept 3 · Sustainability &amp; Innovation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:oklch(0.967 0.013 92);
+  --paper-2:oklch(0.945 0.016 90);
+  --card:oklch(0.985 0.008 92);
+  --forest:oklch(0.33 0.058 158);
+  --forest-d:oklch(0.27 0.05 158);
+  --leaf:oklch(0.62 0.13 142);
+  --leaf-d:oklch(0.5 0.12 145);
+  --clay:oklch(0.5 0.066 60);
+  --clay-l:oklch(0.62 0.06 62);
+  --ink:oklch(0.27 0.02 80);
+  --soft:oklch(0.43 0.02 80);
+  --mute:oklch(0.57 0.018 80);
+  --line:oklch(0.88 0.014 88);
+  --serif:'Newsreader',Georgia,serif;
+  --sans:'Poppins',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1220px;margin:0 auto;padding:0 40px}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.ey{font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--leaf-d);display:inline-flex;align-items:center;gap:9px}
+.ey::before{content:"";width:22px;height:1.5px;background:var(--leaf);display:inline-block}
+h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.012em;line-height:1.08}
+.ph{background:repeating-linear-gradient(135deg,var(--paper-2),var(--paper-2) 13px,var(--card) 13px,var(--card) 26px);border:1px solid var(--line);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--mute)}
+.ph span{font-family:var(--sans);font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--sans);font-weight:600;font-size:14px;padding:14px 26px;border-radius:100px;transition:.2s}
+.btn-p{background:var(--forest);color:var(--paper)}.btn-p:hover{background:var(--forest-d)}
+.btn-o{border:1px solid var(--line);color:var(--ink);background:var(--card)}.btn-o:hover{border-color:var(--forest);color:var(--forest)}
+.arrow{transition:transform .2s}.btn:hover .arrow{transform:translateX(3px)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:color-mix(in oklch,var(--paper) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+nav .logo{height:32px}
+nav .links{display:flex;gap:30px;font-family:var(--sans);font-size:14px;font-weight:500}
+nav .links a{color:var(--soft)}nav .links a:hover{color:var(--forest)}
+nav .links a.act{color:var(--forest);font-weight:600}
+
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-30%;right:-10%;width:60%;height:120%;background:radial-gradient(circle,oklch(0.62 0.13 142 / .1),transparent 60%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;padding:80px 40px 90px;position:relative}
+.hero h1{font-size:clamp(42px,5.8vw,76px)}
+.hero h1 em{font-style:italic;color:var(--leaf-d)}
+.hero .lede{font-size:19px;color:var(--soft);margin:26px 0 32px;max-width:48ch}
+.hero .cta{display:flex;gap:13px;flex-wrap:wrap}
+.hero .figure{position:relative}
+.hero .figure .ph{aspect-ratio:4/5;border-radius:200px 200px 18px 18px}
+.hero .chip{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;box-shadow:0 14px 40px -18px rgba(40,60,30,.4)}
+.hero .chip.a{left:-26px;top:30px}
+.hero .chip.b{right:-20px;bottom:40px}
+.hero .chip .v{font-family:var(--serif);font-size:30px;color:var(--forest);line-height:1}
+.hero .chip .k{font-family:var(--sans);font-size:11px;color:var(--mute);margin-top:3px}
+
+/* marquee strip */
+.strip{background:var(--forest);color:var(--paper)}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;gap:26px;flex-wrap:wrap;font-family:var(--sans)}
+.strip .it{font-size:13.5px;color:oklch(0.86 0.03 150);display:flex;align-items:center;gap:9px}
+.strip .it b{font-family:var(--serif);font-size:22px;font-weight:400;color:var(--paper)}
+
+/* sections */
+section{padding:100px 0}
+.shead{max-width:62ch;margin-bottom:50px}
+.shead h2{font-size:clamp(31px,3.8vw,48px);margin-top:16px}
+.shead p{color:var(--soft);margin-top:14px;font-size:17px}
+
+/* intro */
+.intro .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.intro .figs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.intro .figs .ph:first-child{aspect-ratio:3/4;border-radius:120px 18px 18px 18px}
+.intro .figs .ph:last-child{aspect-ratio:3/4;margin-top:34px;border-radius:18px 18px 120px 18px}
+.intro .big{font-family:var(--serif);font-size:28px;font-weight:300;line-height:1.4}
+.intro .big em{font-style:italic;color:var(--leaf-d)}
+.intro p{color:var(--soft);margin:18px 0}
+.intro .vals{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.intro .vals span{font-family:var(--sans);font-size:13px;background:var(--card);border:1px solid var(--line);padding:8px 15px;border-radius:100px;color:var(--soft)}
+
+/* divisions */
+.divs{background:var(--paper-2)}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.dcard{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+.dcard:hover{transform:translateY(-4px);box-shadow:0 26px 60px -30px rgba(30,60,40,.4)}
+.dcard .top{aspect-ratio:16/10;border-radius:0}
+.dcard .top.ph{border-radius:0;border-left:none;border-right:none;border-top:none}
+.dcard .b{padding:30px 32px 34px}
+.dcard .tag{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf-d)}
+.dcard.elite .tag{color:var(--clay)}
+.dcard h3{font-size:29px;margin:11px 0 12px}
+.dcard p{color:var(--soft);font-size:15px;margin-bottom:22px}
+.dcard .meta{display:flex;gap:24px;padding:18px 0;border-top:1px solid var(--line);margin-bottom:20px}
+.dcard .meta .v{font-family:var(--serif);font-size:24px;color:var(--forest)}
+.dcard .meta .k{font-family:var(--sans);font-size:11px;color:var(--mute)}
+.dcard .lk{font-family:var(--sans);font-weight:600;font-size:14px;color:var(--forest);display:inline-flex;gap:8px;align-items:center}
+
+/* sustainability — hero of this concept */
+.sus{background:var(--forest);color:var(--paper)}
+.sus .ey{color:oklch(0.78 0.12 140)}
+.sus .ey::before{background:var(--leaf)}
+.sus .shead h2{color:var(--paper)}
+.sus .shead p{color:oklch(0.84 0.03 150)}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.scard{background:var(--forest-d);border:1px solid oklch(0.4 0.05 158);border-radius:16px;padding:26px 24px}
+.scard .n{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--leaf);background:oklch(0.4 0.06 150);display:inline-block;padding:5px 11px;border-radius:100px}
+.scard h4{font-family:var(--serif);font-size:21px;font-weight:400;margin:16px 0 8px;color:var(--paper)}
+.scard p{font-size:14px;color:oklch(0.82 0.03 150)}
+.sus .impact{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:18px;border:1px solid oklch(0.4 0.05 158);border-radius:16px;overflow:hidden}
+.sus .impact .i{padding:26px 22px;border-right:1px solid oklch(0.4 0.05 158)}
+.sus .impact .i:last-child{border-right:none}
+.sus .impact .v{font-family:var(--serif);font-size:38px;color:var(--paper);line-height:1}
+.sus .impact .v em{font-style:normal;color:var(--leaf)}
+.sus .impact .k{font-family:var(--sans);font-size:12px;color:oklch(0.8 0.03 150);margin-top:6px}
+
+/* collections / earth to light */
+.coll .arc{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px;font-family:var(--sans);font-size:12px;color:var(--mute)}
+.coll .arc b{color:var(--clay)}
+.cgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.ccard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.22s}
+.ccard:hover{transform:translateY(-4px);border-color:var(--leaf)}
+.ccard .ph{border-radius:0;border-left:none;border-right:none;border-top:none;aspect-ratio:3/4}
+.ccard .ci{padding:16px 16px 20px}
+.ccard .nm{font-family:var(--serif);font-size:21px;color:var(--forest)}
+.ccard .mn{font-family:var(--sans);font-size:11px;font-style:normal;color:var(--leaf-d);margin:2px 0 8px}
+.ccard .ty{font-family:var(--sans);font-size:12.5px;color:var(--soft)}
+.ccard .ct{font-family:var(--sans);font-size:11px;color:var(--mute);margin-top:8px}
+
+/* industries */
+.inds{background:var(--paper-2)}
+.igrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.icard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px 26px}
+.icard .n{font-family:var(--serif);font-size:30px;color:var(--leaf-d);line-height:1}
+.icard h4{font-family:var(--sans);font-weight:600;font-size:16px;margin:14px 0 8px}
+.icard p{font-size:14px;color:var(--soft)}
+
+/* why */
+.why .wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.why .w{border-top:2px solid var(--leaf);padding-top:20px}
+.why .w h4{font-family:var(--sans);font-weight:600;font-size:16px;margin-bottom:8px}
+.why .w p{font-size:14.5px;color:var(--soft)}
+
+/* quote */
+.quote{background:var(--clay);color:var(--paper)}
+.quote .wrap{text-align:center}
+.quote blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(24px,3vw,36px);line-height:1.4;max-width:24ch;margin:0 auto 24px}
+.quote blockquote em{font-style:italic;color:oklch(0.9 0.05 90)}
+.quote .who{font-family:var(--sans);font-size:13px;color:oklch(0.9 0.03 80)}
+.quote .pl{font-family:var(--sans);font-size:10.5px;color:oklch(0.78 0.04 80);margin-top:10px;letter-spacing:.08em;text-transform:uppercase}
+
+/* global */
+.global .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.global .ph{aspect-ratio:4/3;border-radius:18px}
+.global .gstat{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);margin-top:8px}
+.global .g{padding:28px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.global .g:nth-child(2n){border-right:none}
+.global .g:nth-child(n+3){border-bottom:none}
+.global .v{font-family:var(--serif);font-size:42px;color:var(--forest);line-height:1}
+.global .v em{font-style:normal;color:var(--leaf-d)}
+.global .k{font-family:var(--sans);font-size:13px;color:var(--soft);margin-top:6px}
+
+/* cta */
+.cta-band{background:var(--forest);color:var(--paper)}
+.cta-band .wrap{text-align:center;max-width:760px}
+.cta-band h2{font-size:clamp(30px,3.8vw,50px);color:var(--paper)}
+.cta-band p{color:oklch(0.84 0.03 150);margin:16px 0 30px;font-size:17px}
+.cta-band .btn-p{background:var(--leaf);color:var(--forest-d)}.cta-band .btn-p:hover{background:oklch(0.7 0.13 140)}
+.cta-band .btn-o{background:transparent;border-color:oklch(0.5 0.05 155);color:var(--paper)}.cta-band .btn-o:hover{border-color:var(--paper)}
+
+/* footer */
+footer{background:var(--forest-d);color:oklch(0.82 0.03 150);padding:72px 0 36px}
+footer .top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-bottom:46px;border-bottom:1px solid oklch(0.38 0.05 155)}
+footer .logo{height:32px;filter:brightness(0) invert(1);margin-bottom:20px}
+footer .bl p{font-size:14px;max-width:34ch}
+footer h5{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--paper);margin-bottom:16px}
+footer ul{list-style:none}footer li{margin-bottom:10px}
+footer a{font-size:14px;color:oklch(0.82 0.03 150)}footer a:hover{color:var(--paper)}
+footer .ext::after{content:" ↗";color:var(--leaf)}
+footer .bot{display:flex;justify-content:space-between;padding-top:24px;font-family:var(--sans);font-size:12.5px;color:oklch(0.68 0.04 150);flex-wrap:wrap;gap:12px}
+
+@media(max-width:980px){
+  .hero .wrap,.intro .wrap,.global .wrap{grid-template-columns:1fr;gap:44px}
+  .dgrid,.why .wgrid{grid-template-columns:1fr 1fr}
+  .sgrid,.igrid{grid-template-columns:1fr 1fr}
+  .cgrid{grid-template-columns:1fr 1fr 1fr}
+  .sus .impact{grid-template-columns:1fr 1fr}
+  footer .top{grid-template-columns:1fr 1fr}
+  nav .links{display:none}
+  .hero .chip.a{left:0}.hero .chip.b{right:0}
+}
+@media(max-width:600px){
+  .wrap{padding:0 22px}.hero .wrap{padding:54px 22px}
+  section{padding:64px 0}
+  .dgrid,.why .wgrid,.sgrid,.igrid,.cgrid,.sus .impact,.global .gstat,.intro .figs{grid-template-columns:1fr}
+  .global .g{border-right:none}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#"><img class="logo" src="assets/logo-tgs.svg" alt="Taheri General Supplies"></a>
+  <div class="links"><a class="act" href="#">Home</a><a href="#divisions">Divisions</a><a href="#sustainability">Sustainability</a><a href="#collections">Products</a><a href="#industries">Industries</a><a href="#contact">Contact</a></div>
+  <a class="btn btn-p" href="#contact">Start a project <span class="arrow">→</span></a>
+</div></nav>
+
+<!-- hero -->
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="ey">Sustainable industrial supply</div>
+    <h1 style="margin-top:22px">From the earth, <em>made to last.</em></h1>
+    <p class="lede">Taheri General Supplies unites two specialist divisions — hand-woven sisal décor and architectural fenestration — under one promise: industrial capability, sourced and made with care for people and place.</p>
+    <div class="cta"><a class="btn btn-p" href="#divisions">Explore our divisions <span class="arrow">→</span></a><a class="btn btn-o" href="#sustainability">Our impact</a></div>
+  </div>
+  <div class="figure">
+    <div class="ph"><span>Hero — sisal craft / natural material</span></div>
+    <div class="chip a"><div class="v">100%</div><div class="k">Natural sisal fibre</div></div>
+    <div class="chip b"><div class="v">5</div><div class="k">UN SDGs advanced</div></div>
+  </div>
+</div></header>
+
+<!-- strip -->
+<div class="strip"><div class="wrap">
+  <div class="it"><b>2</b> specialist divisions</div>
+  <div class="it"><b>36</b> handcrafted products</div>
+  <div class="it"><b>500+</b> artisans supported</div>
+  <div class="it"><b>18</b> export markets</div>
+  <div class="it"><b>40yr</b> build heritage</div>
+</div></div>
+
+<!-- intro -->
+<section class="intro"><div class="wrap">
+  <div class="figs"><div class="ph"><span>Material close-up</span></div><div class="ph"><span>Artisan hands</span></div></div>
+  <div>
+    <div class="ey">Who we are</div>
+    <p class="big" style="margin-top:16px">A diversified supplier with a conscience — proving that <em>scale and responsibility</em> belong in the same sentence.</p>
+    <p>TGS brings specialist capabilities under one roof: sustainable sisal décor crafted by East African artisans, and architectural fenestration engineered for demanding builds. Across both, we hold to renewable sourcing, fair work and dependable delivery.</p>
+    <div class="vals"><span>Renewable materials</span><span>Fair, dignified work</span><span>Audited quality</span><span>Export-ready</span></div>
+  </div>
+</div></section>
+
+<!-- divisions -->
+<section class="divs" id="divisions"><div class="wrap">
+  <div class="shead"><div class="ey">Our divisions</div><h2>Two businesses, one set of values.</h2></div>
+  <div class="dgrid">
+    <div class="dcard">
+      <div class="top ph"><span>BSI — woven sisal lighting</span></div>
+      <div class="b">
+        <div class="tag">Better Sisal Initiative</div>
+        <h3>Sustainable sisal décor</h3>
+        <p>Hand-woven lighting, furniture and décor in 100% natural sisal — a journey from African land to living spaces, crafted largely by women artisans.</p>
+        <div class="meta"><div><div class="v">36</div><div class="k">Products</div></div><div><div class="v">5</div><div class="k">Collections</div></div><div><div class="v">100%</div><div class="k">Natural fibre</div></div></div>
+        <a class="lk" href="#collections">Discover BSI <span class="arrow">→</span></a>
+      </div>
+    </div>
+    <div class="dcard elite">
+      <div class="top ph"><span>Elite — architectural glazing</span></div>
+      <div class="b">
+        <div class="tag">Elite Fenestration</div>
+        <h3>Architectural fenestration</h3>
+        <p>A 40-year, award-winning design-build firm — aluminium &amp; glass systems, façades, railings and turnkey architectural contracts.</p>
+        <div class="meta"><div><div class="v">40yr</div><div class="k">Heritage</div></div><div><div class="v">52</div><div class="k">Awards</div></div><div><div class="v">21</div><div class="k">Services</div></div></div>
+        <a class="lk" href="https://elitefenestration.com" target="_blank" rel="noopener">Visit Elite Fenestration <span class="arrow">↗</span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- sustainability -->
+<section class="sus" id="sustainability"><div class="wrap">
+  <div class="shead"><div class="ey">Sustainability &amp; impact</div><h2>Conscious by design, not by claim.</h2><p>Sisal is fast-growing, biodegradable and minimally processed. The hands that weave it earn fair, dignified income. Our commitments are embedded in the process — and aligned to the UN Sustainable Development Goals.</p></div>
+  <div class="sgrid">
+    <div class="scard"><span class="n">SDG 5 · 8</span><h4>People first</h4><p>Fair income, skill-building and recognition for women artisans — inclusive growth and community resilience.</p></div>
+    <div class="scard"><span class="n">SDG 12</span><h4>Made responsibly</h4><p>Renewable fibre, minimal processing and low-waste production over synthetic alternatives.</p></div>
+    <div class="scard"><span class="n">SDG 13 · 15</span><h4>Lighter on land</h4><p>A biodegradable material with a reduced carbon footprint, supporting climate action and life on land.</p></div>
+  </div>
+  <div class="impact">
+    <div class="i"><div class="v"><em>100%</em></div><div class="k">Natural sisal fibre</div></div>
+    <div class="i"><div class="v"><em>500+</em></div><div class="k">Artisans in network</div></div>
+    <div class="i"><div class="v"><em>5</em></div><div class="k">UN SDGs advanced</div></div>
+    <div class="i"><div class="v"><em>Low</em></div><div class="k">Processing footprint</div></div>
+  </div>
+</div></section>
+
+<!-- collections -->
+<section class="coll" id="collections"><div class="wrap">
+  <div class="shead"><div class="ey">BSI · From earth to light</div><h2>Five collections, woven by hand.</h2><p>The catalogue follows sisal's journey — each collection named in Swahili for the chapter it tells.</p></div>
+  <div class="arc"><b>The Land</b> → <b>The Hands</b> → <b>The Forms</b> → <b>The Light</b> → <b>The Living</b></div>
+  <div class="cgrid">
+    <div class="ccard"><div class="ph"><span>Msingi</span></div><div class="ci"><div class="nm">Msingi</div><div class="mn">"foundation"</div><div class="ty">Table lamps &amp; shades</div><div class="ct">3 products · XS–XL</div></div></div>
+    <div class="ccard"><div class="ph"><span>Nguzo</span></div><div class="ci"><div class="nm">Nguzo</div><div class="mn">"pillar"</div><div class="ty">Floor lamps &amp; stands</div><div class="ct">10 products</div></div></div>
+    <div class="ccard"><div class="ph"><span>Anga</span></div><div class="ci"><div class="nm">Anga</div><div class="mn">"sky"</div><div class="ty">Ceiling &amp; pendants</div><div class="ct">11 products</div></div></div>
+    <div class="ccard"><div class="ph"><span>Mwanga</span></div><div class="ci"><div class="nm">Mwanga</div><div class="mn">"light"</div><div class="ty">Wall lights &amp; sconces</div><div class="ct">6 products</div></div></div>
+    <div class="ccard"><div class="ph"><span>Uhai</span></div><div class="ci"><div class="nm">Uhai</div><div class="mn">"life"</div><div class="ty">Furniture &amp; décor</div><div class="ct">6 products</div></div></div>
+  </div>
+</div></section>
+
+<!-- industries -->
+<section class="inds" id="industries"><div class="wrap">
+  <div class="shead"><div class="ey">Industries served</div><h2>Specified by people who build with intention.</h2></div>
+  <div class="igrid">
+    <div class="icard"><div class="n">01</div><h4>Hospitality</h4><p>Hotels &amp; resorts wanting signature, sustainable interiors at scale.</p></div>
+    <div class="icard"><div class="n">02</div><h4>Architecture &amp; Design</h4><p>Specifiers sourcing décor and fenestration together.</p></div>
+    <div class="icard"><div class="n">03</div><h4>Developers</h4><p>Residential &amp; mixed-use fit-outs, end to end.</p></div>
+    <div class="icard"><div class="n">04</div><h4>Construction</h4><p>Reliable supply plus turnkey installation.</p></div>
+    <div class="icard"><div class="n">05</div><h4>Government &amp; NGO</h4><p>Compliant, documented, impact-aligned supply.</p></div>
+    <div class="icard"><div class="n">06</div><h4>Export &amp; Distribution</h4><p>Cross-border sourcing with full logistics support.</p></div>
+  </div>
+</div></section>
+
+<!-- why -->
+<section class="why"><div class="wrap">
+  <div class="shead"><div class="ey">Why TGS</div><h2>Responsibility you can specify.</h2></div>
+  <div class="wgrid">
+    <div class="w"><h4>One conscientious partner</h4><p>Multiple categories, a single relationship and one standard of care.</p></div>
+    <div class="w"><h4>Renewable by default</h4><p>Materials chosen for their footprint, not just their finish.</p></div>
+    <div class="w"><h4>Fair by design</h4><p>Dignified livelihoods built into the supply chain.</p></div>
+    <div class="w"><h4>Globally dependable</h4><p>Documentation, packaging and freight handled to destination.</p></div>
+  </div>
+</div></section>
+
+<!-- quote -->
+<section class="quote"><div class="wrap">
+  <div class="ey" style="color:oklch(0.92 0.04 85);justify-content:center;margin-bottom:24px">Client perspective</div>
+  <blockquote>"They let us hit our ESG targets <em>and</em> our design brief — the sustainability story is real, not a sticker."</blockquote>
+  <div class="who">Design Director · Boutique Resort Group</div>
+  <div class="pl">Placeholder — to be replaced with verified client reference</div>
+</div></section>
+
+<!-- global -->
+<section class="global"><div class="wrap">
+  <div><div class="ey">Global reach</div><div class="shead" style="margin-bottom:24px"><h2>From African craft to international sites.</h2></div>
+    <div class="gstat">
+      <div class="g"><div class="v"><em>18</em></div><div class="k">Export markets</div></div>
+      <div class="g"><div class="v"><em>3</em></div><div class="k">Continents supplied</div></div>
+      <div class="g"><div class="v"><em>500+</em></div><div class="k">Artisan network</div></div>
+      <div class="g"><div class="v"><em>40yr</em></div><div class="k">Build heritage</div></div>
+    </div>
+  </div>
+  <div class="ph"><span>World map / reach illustration</span></div>
+</div></section>
+
+<!-- cta -->
+<section class="cta-band" id="contact"><div class="wrap">
+  <div class="ey" style="color:oklch(0.78 0.12 140);justify-content:center;margin-bottom:16px">Start a conversation</div>
+  <h2>Build something worth making.</h2>
+  <p>Product inquiry, specification support or a turnkey brief — our team responds within one business day.</p>
+  <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap"><a class="btn btn-p" href="#">Request a quote <span class="arrow">→</span></a><a class="btn btn-o" href="#">Download catalogue</a></div>
+</div></section>
+
+<!-- footer -->
+<footer><div class="wrap">
+  <div class="top">
+    <div class="bl"><img class="logo" src="assets/logo-tgs.svg" alt="TGS"><p>A diversified, sustainability-led supplier uniting hand-woven sisal décor and architectural fenestration under one accountable group.</p></div>
+    <div><h5>Divisions</h5><ul><li><a href="#collections">Better Sisal Initiative</a></li><li><a href="https://elitefenestration.com" class="ext" target="_blank" rel="noopener">Elite Fenestration</a></li><li><a href="#divisions">Overview</a></li></ul></div>
+    <div><h5>Company</h5><ul><li><a href="#">About TGS</a></li><li><a href="#sustainability">Sustainability</a></li><li><a href="#industries">Industries</a></li><li><a href="#">Standards &amp; Commitments</a></li></ul></div>
+    <div><h5>Connect</h5><ul><li><a href="#contact">Contact &amp; Export Desk</a></li><li><a href="#">Request a quote</a></li><li><a href="#">Download catalogue</a></li></ul></div>
+  </div>
+  <div class="bot"><div>© 2026 Taheri General Supplies. All rights reserved.</div><div>Concept 3 · Sustainability &amp; Innovation — hypothetical figures for demonstration</div></div>
+</div></footer>
+
+</body>
+</html>

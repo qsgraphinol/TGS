@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product — Better Sisal Initiative · TGS</title>
+<link rel="stylesheet" href="css/tgs.css">
+<style>
+.detail{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;padding:36px 0 20px}
+.gallery .main{aspect-ratio:1/1;border-radius:18px}
+.gallery .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+.gallery .thumbs .ph{aspect-ratio:1/1;border-radius:10px;cursor:pointer}
+.detail .code{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf-d)}
+.detail h1{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.4vw,52px);margin:10px 0 6px}
+.detail .meaning{font-family:var(--sans);font-size:14px;color:var(--mute);margin-bottom:18px}
+.detail .desc{font-size:17px;color:var(--soft);margin-bottom:22px}
+.detail .usebox{background:var(--paper-2);border:1px solid var(--line);border-left:3px solid var(--leaf);border-radius:0 12px 12px 0;padding:16px 20px;margin-bottom:26px}
+.detail .usebox .l{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--leaf-d);margin-bottom:5px}
+.detail .usebox p{font-size:15px;color:var(--ink);margin:0}
+.sizes{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 26px}
+.sizes .sb{font-family:var(--sans);font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:9px;padding:9px 16px;color:var(--soft);background:var(--card);cursor:pointer;transition:.15s}
+.sizes .sb:hover,.sizes .sb.on{border-color:var(--forest);background:var(--forest);color:var(--paper)}
+.buybar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.attrs{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.attrs span{font-family:var(--sans);font-size:12.5px;background:var(--card);border:1px solid var(--line);padding:7px 14px;border-radius:100px;color:var(--soft)}
+.specwrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.note-pill{font-family:var(--sans);font-size:12px;color:var(--mute);margin-top:14px}
+@media(max-width:980px){.detail,.specwrap{grid-template-columns:1fr;gap:34px}}
+</style>
+</head>
+<body>
+
+<nav class="site"><div class="wrap">
+  <a href="index.html"><img class="logo" src="assets/logo-tgs.svg" alt="Taheri General Supplies"></a>
+  <div class="links" id="navlinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="bsi.html">Better Sisal</a>
+    <a class="act" href="products.html">Products</a>
+    <a href="culinary.html">Culinary Guild</a>
+    <a href="elite.html">Elite Fenestration</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <a class="btn btn-p" href="contact.html">Enquire now <span class="arrow">→</span></a>
+    <button class="menu-btn" onclick="document.getElementById('navlinks').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</div></nav>
+
+<div class="wrap"><div class="crumb" id="crumb"><a href="index.html">Home</a><span class="sep">/</span><a href="products.html">Products</a></div></div>
+
+<section class="tight" style="padding-top:0" data-screen-label="Product detail"><div class="wrap">
+  <div class="detail">
+    <div class="gallery">
+      <div class="main ph" id="mainimg"><span>Product photography</span></div>
+      <div class="thumbs">
+        <div class="ph"><span>View 1</span></div>
+        <div class="ph"><span>Detail</span></div>
+        <div class="ph"><span>In situ</span></div>
+        <div class="ph"><span>Scale</span></div>
+      </div>
+    </div>
+    <div class="info">
+      <div class="code" id="p-code">BSI-000 · Collection</div>
+      <h1 id="p-name">Product</h1>
+      <div class="meaning" id="p-meaning"></div>
+      <p class="desc" id="p-desc"></p>
+      <div class="usebox"><div class="l">Specified for</div><p id="p-use"></p></div>
+      <div style="font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:4px">Available sizes</div>
+      <div class="sizes" id="p-sizes"></div>
+      <div class="buybar">
+        <a class="btn btn-p" href="contact.html" id="quoteBtn">Request a quote <span class="arrow">→</span></a>
+        <a class="btn btn-o" href="contact.html">Add to inquiry</a>
+      </div>
+      <div class="attrs">
+        <span>100% natural sisal</span><span>Hand-woven</span><span>Made in East Africa</span><span>Export-ready</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- specs + applications -->
+<section class="tight" style="background:var(--paper-2)"><div class="wrap">
+  <div class="specwrap">
+    <div>
+      <div class="ey">Specifications</div>
+      <h2 style="font-family:var(--serif);font-weight:300;font-size:30px;margin:14px 0 18px">The details.</h2>
+      <table class="spec">
+        <tr><th>Product number</th><td id="s-id">—</td></tr>
+        <tr><th>Collection</th><td id="s-coll">—</td></tr>
+        <tr><th>Type</th><td id="s-type">—</td></tr>
+        <tr><th>Form</th><td id="s-form">—</td></tr>
+        <tr><th>Material</th><td>100% natural sisal fibre (Agave sisalana)</td></tr>
+        <tr><th>Construction</th><td>Hand-woven by East African artisans</td></tr>
+        <tr><th>Available sizes</th><td id="s-sizes">—</td></tr>
+        <tr><th>Finish</th><td>Natural sisal (custom tones on request)</td></tr>
+        <tr><th>Lead time</th><td>6–8 weeks (indicative)</td></tr>
+        <tr><th>Minimum order</th><td>Single unit · volume pricing available</td></tr>
+      </table>
+      <p class="note-pill">Dimensions &amp; lead times are indicative placeholders — to be confirmed per order.</p>
+    </div>
+    <div>
+      <div class="ey">Applications</div>
+      <h2 style="font-family:var(--serif);font-weight:300;font-size:30px;margin:14px 0 18px">Where it works.</h2>
+      <div class="igrid" style="grid-template-columns:1fr 1fr">
+        <div class="icard"><h4 style="font-family:var(--sans);font-weight:600;font-size:15px;margin-bottom:6px">Hospitality</h4><p style="font-size:14px;color:var(--soft)">Hotels, resorts &amp; restaurants seeking signature, sustainable interiors.</p></div>
+        <div class="icard"><h4 style="font-family:var(--sans);font-weight:600;font-size:15px;margin-bottom:6px">Residential</h4><p style="font-size:14px;color:var(--soft)">Premium homes and conscious-living spaces.</p></div>
+        <div class="icard"><h4 style="font-family:var(--sans);font-weight:600;font-size:15px;margin-bottom:6px">Commercial</h4><p style="font-size:14px;color:var(--soft)">Lobbies, lounges and workspaces with character.</p></div>
+        <div class="icard"><h4 style="font-family:var(--sans);font-weight:600;font-size:15px;margin-bottom:6px">Custom</h4><p style="font-size:14px;color:var(--soft)">Bespoke sizing and finishes for specific briefs.</p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- related -->
+<section class="tight"><div class="wrap">
+  <div class="shead"><div class="ey">More from this collection</div><h2 style="font-family:var(--serif);font-weight:300;font-size:30px;margin-top:14px" id="rel-title">Related pieces</h2></div>
+  <div class="pgrid" id="related"></div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta-band"><div class="wrap">
+  <div class="ey center" style="color:oklch(0.78 0.12 140);margin-bottom:16px">Specify with us</div>
+  <h2>Bring this piece into your project.</h2>
+  <p>Request a quote, ask about custom sizing, or talk to our trade desk about volume.</p>
+  <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap"><a class="btn btn-leaf" href="contact.html">Request a quote <span class="arrow">→</span></a><a class="btn btn-o" href="products.html">Back to products</a></div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <div class="top">
+    <div class="bl"><img class="logo" src="assets/logo-tgs.svg" alt="TGS"><p>A diversified, sustainability-led supplier uniting hand-woven sisal décor, premium food supply and architectural fenestration under one accountable group.</p></div>
+    <div><h5>Divisions</h5><ul><li><a href="bsi.html">Better Sisal Initiative</a></li><li><a href="culinary.html">Culinary Guild</a></li><li><a href="elite.html">Elite Fenestration</a></li><li><a href="products.html">All products</a></li></ul></div>
+    <div><h5>Company</h5><ul><li><a href="about.html">About TGS</a></li><li><a href="index.html#sustainability">Sustainability</a></li><li><a href="bsi.html#standards">Standards &amp; Commitments</a></li></ul></div>
+    <div><h5>Connect</h5><ul><li><a href="contact.html">Contact &amp; Export Desk</a></li><li><a href="contact.html">Request a quote</a></li><li><a href="contact.html">Download catalogue</a></li></ul></div>
+  </div>
+  <div class="bot"><div>© 2026 Taheri General Supplies. All rights reserved.</div><div>Hi-fi prototype · Concept 3 — hypothetical figures for demonstration</div></div>
+</div></footer>
+
+<script src="js/products-data.js"></script>
+<script>
+(function(){
+  var colls=window.BSI_COLLECTIONS, prods=window.BSI_PRODUCTS;
+  var id=new URLSearchParams(location.search).get('id')||'BSI-014';
+  var p=prods.find(function(x){return x.id===id;})||prods[0];
+  var c=colls[p.c];
+  function set(el,v){var n=document.getElementById(el);if(n)n.textContent=v;}
+  document.title=p.name+' — '+c.name+' · BSI · TGS';
+  set('p-code',p.id+' · '+c.name);
+  set('p-name',p.name);
+  set('p-meaning','“'+c.meaning+'” — '+c.type);
+  set('p-desc',p.desc);
+  set('p-use',p.use);
+  set('mainimg-x');
+  document.getElementById('mainimg').querySelector('span').textContent=c.name+' "'+p.name+'" — photography';
+  // crumb
+  document.getElementById('crumb').innerHTML='<a href="index.html">Home</a><span class="sep">/</span><a href="products.html">Products</a><span class="sep">/</span><a href="products.html?c='+p.c+'">'+c.name+'</a><span class="sep">/</span>'+p.name;
+  // sizes
+  document.getElementById('p-sizes').innerHTML=p.sizes.map(function(s,i){return '<button class="sb'+(i===0?' on':'')+'">'+s+'</button>';}).join('');
+  document.getElementById('p-sizes').addEventListener('click',function(e){
+    var b=e.target.closest('.sb'); if(!b)return;
+    [].forEach.call(this.children,function(x){x.classList.remove('on');}); b.classList.add('on');
+  });
+  // specs
+  set('s-id',p.id); set('s-coll',c.name+' ("'+c.meaning+'")'); set('s-type',c.type);
+  set('s-form',p.form); set('s-sizes',p.sizes.join(', '));
+  // related (same collection, exclude self, up to 4)
+  var rel=prods.filter(function(x){return x.c===p.c&&x.id!==p.id;}).slice(0,4);
+  if(rel.length<4){ rel=rel.concat(prods.filter(function(x){return x.c!==p.c;}).slice(0,4-rel.length)); }
+  document.getElementById('rel-title').textContent='More from '+c.name;
+  document.getElementById('related').innerHTML=rel.map(function(r){
+    return '<a class="pcard" href="product.html?id='+r.id+'"><div class="ph"><span>'+r.name+'</span></div>'+
+      '<div class="pb"><div class="code">'+r.id+' · '+colls[r.c].name+'</div><div class="nm">'+r.name+'</div>'+
+      '<div class="desc">'+r.form+'</div></div></a>';
+  }).join('');
+})();
+</script>
+<template id="__bundler_thumbnail" data-bg-color="#2b5d40">
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" fill="#2b5d40"/>
+<text x="600" y="420" font-family="Poppins,Arial,sans-serif" font-size="180" font-weight="700" fill="#ffffff" text-anchor="middle">tgs</text>
+</svg></template>
+</body>
+</html>

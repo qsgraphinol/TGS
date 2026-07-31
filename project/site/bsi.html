@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Better Sisal Initiative — Sustainable sisal décor by TGS</title>
+<link rel="stylesheet" href="css/tgs.css">
+<style>
+.bsi-hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.bsi-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 90% at 85% 10%,oklch(0.62 0.13 142 / .1),transparent 60%);pointer-events:none}
+.bsi-hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:60px 40px 80px;position:relative}
+.bsi-hero h1{font-size:clamp(40px,5.4vw,68px)}
+.bsi-hero h1 em{font-style:italic;color:var(--leaf-d)}
+.bsi-hero .lede{font-size:18px;color:var(--soft);margin:22px 0 30px;max-width:46ch}
+.bsi-hero .figure .ph{aspect-ratio:1/1;border-radius:24px}
+.bsi-logo{height:42px;margin-bottom:24px}
+/* earth to light chapters */
+.chapters .ch{display:grid;grid-template-columns:80px 1fr 1fr;gap:40px;align-items:center;padding:40px 0;border-bottom:1px solid var(--line)}
+.chapters .ch:nth-child(even){background:transparent}
+.chapters .ch .idx{font-family:var(--serif);font-size:48px;color:var(--leaf);line-height:1}
+.chapters .ch h3{font-family:var(--serif);font-size:28px;font-weight:400;margin-bottom:10px}
+.chapters .ch .sw{font-family:var(--sans);font-size:12px;color:var(--leaf-d);font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px;display:block}
+.chapters .ch p{color:var(--soft);font-size:15px;max-width:52ch}
+.chapters .ch .ph{aspect-ratio:16/10}
+.chapters .ch.flip .ph{order:-1}
+.material{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.matcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
+.matcard h4{font-family:var(--sans);font-weight:600;font-size:15px;margin-bottom:8px}
+.matcard p{font-size:13.5px;color:var(--soft)}
+.matcard .ic{font-family:var(--serif);font-size:28px;color:var(--leaf-d);line-height:1;margin-bottom:14px}
+.std{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.stdcard{display:flex;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px}
+.stdcard .b h4{font-family:var(--sans);font-weight:600;font-size:16px;margin-bottom:6px}
+.stdcard .b p{font-size:14px;color:var(--soft)}
+.stdcard .mk{font-family:var(--serif);font-size:13px;color:var(--forest);font-weight:500;background:var(--paper-2);border:1px solid var(--line);border-radius:10px;width:54px;height:54px;display:flex;align-items:center;justify-content:center;flex:none}
+@media(max-width:980px){.bsi-hero .wrap{grid-template-columns:1fr;gap:40px}.chapters .ch{grid-template-columns:1fr;gap:18px}.chapters .ch.flip .ph{order:0}.material{grid-template-columns:1fr 1fr}.std{grid-template-columns:1fr}}
+@media(max-width:600px){.material{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav class="site"><div class="wrap">
+  <a href="index.html"><img class="logo" src="assets/logo-tgs.svg" alt="Taheri General Supplies"></a>
+  <div class="links" id="navlinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a class="act" href="bsi.html">Better Sisal</a>
+    <a href="products.html">Products</a>
+    <a href="culinary.html">Culinary Guild</a>
+    <a href="elite.html">Elite Fenestration</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <a class="btn btn-p" href="contact.html">Enquire now <span class="arrow">→</span></a>
+    <button class="menu-btn" onclick="document.getElementById('navlinks').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</div></nav>
+
+<div class="wrap"><div class="crumb"><a href="index.html">Home</a><span class="sep">/</span>Better Sisal Initiative</div></div>
+
+<!-- HERO -->
+<header class="bsi-hero" data-screen-label="BSI landing"><div class="wrap">
+  <div>
+    <img class="bsi-logo" src="assets/logo-bsi.svg" alt="Better Sisal Initiative">
+    <h1>Where the earth <em>becomes light.</em></h1>
+    <p class="lede">The Better Sisal Initiative turns one of Africa's most resilient natural fibres into refined, hand-woven décor — pairing the hands of East African artisans, many of them women, with the standards a global hospitality buyer expects.</p>
+    <div style="display:flex;gap:13px;flex-wrap:wrap"><a class="btn btn-p" href="products.html">Browse the collections <span class="arrow">→</span></a><a class="btn btn-o" href="#standards">Our standards</a></div>
+  </div>
+  <div class="figure"><div class="ph imgph" style="background-image:url('https://images.unsplash.com/photo-1455669175216-9017c9b02fc6?w=1400&q=80&auto=format&fit=crop')"></div></div>
+</div></header>
+
+<!-- intro stat strip -->
+<div class="strip" style="background:var(--forest);color:var(--paper)"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;padding:20px 40px;gap:26px;flex-wrap:wrap">
+  <div style="font-size:13.5px;color:oklch(0.86 0.03 150);display:flex;align-items:center;gap:9px"><b style="font-family:var(--serif);font-size:22px;font-weight:400;color:var(--paper)">36</b> products</div>
+  <div style="font-size:13.5px;color:oklch(0.86 0.03 150);display:flex;align-items:center;gap:9px"><b style="font-family:var(--serif);font-size:22px;font-weight:400;color:var(--paper)">5</b> collections</div>
+  <div style="font-size:13.5px;color:oklch(0.86 0.03 150);display:flex;align-items:center;gap:9px"><b style="font-family:var(--serif);font-size:22px;font-weight:400;color:var(--paper)">100%</b> natural sisal</div>
+  <div style="font-size:13.5px;color:oklch(0.86 0.03 150);display:flex;align-items:center;gap:9px"><b style="font-family:var(--serif);font-size:22px;font-weight:400;color:var(--paper)">500+</b> artisans</div>
+  <div style="font-size:13.5px;color:oklch(0.86 0.03 150);display:flex;align-items:center;gap:9px"><b style="font-family:var(--serif);font-size:22px;font-weight:400;color:var(--paper)">XS–XL</b> sizing</div>
+</div></div>
+
+<!-- FROM EARTH TO LIGHT -->
+<section><div class="wrap">
+  <div class="shead center" style="text-align:center"><div class="ey center">The journey</div><h2>From earth to light.</h2><p style="margin-left:auto;margin-right:auto">Every BSI piece travels the same path — from African land, through skilled hands, into form, light and life. Our five collections are named in Swahili for the chapter each one tells.</p></div>
+  <div class="chapters">
+    <div class="ch"><div class="idx">01</div><div><span class="sw">The Land</span><h3>It begins in the soil.</h3><p>Sisal (Agave sisalana) thrives in East Africa's climate — fast-growing, drought-resilient and renewable. A crop that asks little of the land and gives back a fibre of remarkable strength.</p></div><div class="ph imgph" style="background-image:url('https://images.unsplash.com/photo-1760328773324-f9e8082c7cd0?w=1400&q=80&auto=format&fit=crop')"></div></div>
+    <div class="ch flip"><div class="idx">02</div><div><span class="sw">The Hands · Msingi &amp; Nguzo</span><h3>Shaped by skilled artisans.</h3><p>The fibre is cleaned, spun and hand-woven by East African artisans — many of them women — whose craft turns raw material into structure. Their skill is the foundation the whole brand stands on.</p></div><div class="ph imgph" style="background-image:url('https://images.unsplash.com/photo-1768902406144-a348c559c73c?w=1400&q=80&auto=format&fit=crop')"></div></div>
+    <div class="ch"><div class="idx">03</div><div><span class="sw">The Forms · Anga</span><h3>Craft meets contemporary design.</h3><p>Woven structures become considered objects — lamps, pendants and sculptural forms where traditional technique meets a clean, modern design language built for international interiors.</p></div><div class="ph imgph" style="background-image:url('https://images.unsplash.com/photo-1646170629004-b3c84a27fc17?w=1400&q=80&auto=format&fit=crop')"></div></div>
+    <div class="ch flip"><div class="idx">04</div><div><span class="sw">The Light · Mwanga</span><h3>Spaces, transformed.</h3><p>Sisal's open weave does something synthetic shades cannot — it filters light into a warm, golden, dappled glow. Each piece reads as sculpture by day and atmosphere by night.</p></div><div class="ph imgph" style="background-image:url('https://images.unsplash.com/photo-1544914167-c71759753c6d?w=1400&q=80&auto=format&fit=crop')"></div></div>
+    <div class="ch"><div class="idx">05</div><div><span class="sw">The Living · Uhai</span><h3>Beyond lighting, into life.</h3><p>The story completes in furniture, mirrors and décor — sisal as a material for living, not just illuminating. A complete, coherent world for conscious interiors.</p></div><div class="ph imgph" style="background-image:url('https://images.unsplash.com/photo-1607975869331-0fc901d8b5a9?w=1400&q=80&auto=format&fit=crop')"></div></div>
+  </div>
+  <div style="text-align:center;margin-top:44px"><a class="btn btn-p" href="products.html">Explore all 36 products <span class="arrow">→</span></a></div>
+</div></section>
+
+<!-- COLLECTIONS GRID -->
+<section class="tight" style="background:var(--paper-2)"><div class="wrap">
+  <div class="shead"><div class="ey">The five collections</div><h2>Named for the role they play.</h2></div>
+  <div class="cgrid">
+    <a class="ccard" href="products.html?c=msingi"><div class="ph"><span>Msingi</span></div><div class="ci"><div class="nm">Msingi</div><div class="mn">"foundation"</div><div class="ty">Table lamps &amp; shades</div><div class="ct">3 products · XS–XL</div></div></a>
+    <a class="ccard" href="products.html?c=nguzo"><div class="ph"><span>Nguzo</span></div><div class="ci"><div class="nm">Nguzo</div><div class="mn">"pillar"</div><div class="ty">Floor lamps &amp; stands</div><div class="ct">10 products</div></div></a>
+    <a class="ccard" href="products.html?c=anga"><div class="ph"><span>Anga</span></div><div class="ci"><div class="nm">Anga</div><div class="mn">"sky"</div><div class="ty">Ceiling &amp; pendants</div><div class="ct">11 products</div></div></a>
+    <a class="ccard" href="products.html?c=mwanga"><div class="ph"><span>Mwanga</span></div><div class="ci"><div class="nm">Mwanga</div><div class="mn">"light"</div><div class="ty">Wall lights &amp; sconces</div><div class="ct">6 products</div></div></a>
+    <a class="ccard" href="products.html?c=uhai"><div class="ph"><span>Uhai</span></div><div class="ci"><div class="nm">Uhai</div><div class="mn">"life"</div><div class="ty">Furniture &amp; décor</div><div class="ct">6 products</div></div></a>
+  </div>
+</div></section>
+
+<!-- MATERIAL -->
+<section><div class="wrap">
+  <div class="shead"><div class="ey">The material</div><h2>Why sisal.</h2></div>
+  <div class="material">
+    <div class="matcard"><div class="ic">✦</div><h4>Renewable</h4><p>A fast-growing agave crop that regenerates quickly with minimal inputs.</p></div>
+    <div class="matcard"><div class="ic">◷</div><h4>Durable</h4><p>One of the strongest natural fibres — resilient enough for everyday living.</p></div>
+    <div class="matcard"><div class="ic">❋</div><h4>Biodegradable</h4><p>Naturally compostable at end of life, unlike synthetic alternatives.</p></div>
+    <div class="matcard"><div class="ic">☀</div><h4>Light-shaping</h4><p>An open weave that filters illumination into a warm, golden glow.</p></div>
+  </div>
+</div></section>
+
+<!-- STANDARDS & COMMITMENTS -->
+<section class="sus" id="standards"><div class="wrap">
+  <div class="shead"><div class="ey">Standards &amp; commitments</div><h2>Held to more than a finish.</h2><p>We don't trade on certification badges we haven't earned. Instead, these are the commitments embedded in how BSI sources, makes and ships — aligned to the UN Sustainable Development Goals.</p></div>
+  <div class="std">
+    <div class="stdcard"><div class="mk">SDG 5</div><div class="b"><h4>Gender equality</h4><p>Prioritising women artisans with fair pay, recognition and pathways to leadership.</p></div></div>
+    <div class="stdcard"><div class="mk">SDG 8</div><div class="b"><h4>Decent work</h4><p>Dignified, safe employment and skill-building within artisan communities.</p></div></div>
+    <div class="stdcard"><div class="mk">SDG 12</div><div class="b"><h4>Responsible production</h4><p>Minimal processing, low waste and renewable inputs over synthetics.</p></div></div>
+    <div class="stdcard"><div class="mk">SDG 13</div><div class="b"><h4>Climate action</h4><p>A naturally low-carbon material with a light manufacturing footprint.</p></div></div>
+    <div class="stdcard"><div class="mk">SDG 15</div><div class="b"><h4>Life on land</h4><p>A crop that supports soil health and asks little of the ecosystems around it.</p></div></div>
+    <div class="stdcard"><div class="mk">QA</div><div class="b"><h4>Material integrity</h4><p>Every batch checked for weave consistency, finish and structural quality before shipping.</p></div></div>
+  </div>
+  <p style="font-family:var(--sans);font-size:12px;color:oklch(0.7 0.04 150);margin-top:20px">Formal third-party certifications to be added as verified.</p>
+</div></section>
+
+<!-- CUSTOM & CONTRACT -->
+<section><div class="wrap"><div class="dgrid">
+  <div class="dcard"><div class="b" style="padding:34px 34px 38px">
+    <div class="tag">Custom &amp; contract</div>
+    <h3 style="margin-top:10px">Made to your space.</h3>
+    <p>Beyond the catalogue, our artisan network produces bespoke sisal pieces — door mats, rugs, carpets and made-to-spec creations tailored to a project's concept, scale and sustainability goals.</p>
+    <a class="lk" href="contact.html">Start a custom project <span class="arrow">→</span></a>
+  </div></div>
+  <div class="dcard"><div class="b" style="padding:34px 34px 38px">
+    <div class="tag">For specifiers</div>
+    <h3 style="margin-top:10px">Hospitality &amp; trade.</h3>
+    <p>Volume pricing, lead-time planning and specification support for hotels, resorts, designers and developers fitting out at scale. One contact, full logistics.</p>
+    <a class="lk" href="contact.html">Talk to the trade desk <span class="arrow">→</span></a>
+  </div></div>
+</div></div></section>
+
+<!-- CTA -->
+<section class="cta-band"><div class="wrap">
+  <div class="ey center" style="color:oklch(0.78 0.12 140);margin-bottom:16px">Begin</div>
+  <h2>Bring sisal into your space.</h2>
+  <p>Browse the full range or send us a brief — we respond within one business day.</p>
+  <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap"><a class="btn btn-leaf" href="products.html">View products <span class="arrow">→</span></a><a class="btn btn-o" href="contact.html">Request a quote</a></div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <div class="top">
+    <div class="bl"><img class="logo" src="assets/logo-tgs.svg" alt="TGS"><p>A diversified, sustainability-led supplier uniting hand-woven sisal décor, premium food supply and architectural fenestration under one accountable group.</p></div>
+    <div><h5>Divisions</h5><ul><li><a href="bsi.html">Better Sisal Initiative</a></li><li><a href="culinary.html">Culinary Guild</a></li><li><a href="elite.html">Elite Fenestration</a></li><li><a href="products.html">All products</a></li></ul></div>
+    <div><h5>Company</h5><ul><li><a href="about.html">About TGS</a></li><li><a href="index.html#sustainability">Sustainability</a></li><li><a href="bsi.html#standards">Standards &amp; Commitments</a></li></ul></div>
+    <div><h5>Connect</h5><ul><li><a href="contact.html">Contact &amp; Export Desk</a></li><li><a href="contact.html">Request a quote</a></li><li><a href="contact.html">Download catalogue</a></li></ul></div>
+  </div>
+  <div class="bot"><div>© 2026 Taheri General Supplies. All rights reserved.</div><div>Hi-fi prototype · Concept 3 — hypothetical figures for demonstration</div></div>
+</div></footer>
+
+<template id="__bundler_thumbnail" data-bg-color="#2b5d40">
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" fill="#2b5d40"/>
+<text x="600" y="420" font-family="Poppins,Arial,sans-serif" font-size="180" font-weight="700" fill="#ffffff" text-anchor="middle">tgs</text>
+</svg></template>
+</body>
+</html>

@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  /* brand palette — derived from TGS/BSI/Elite logo colors */
+  --color-paper: oklch(0.967 0.013 92);
+  --color-paper-2: oklch(0.945 0.016 90);
+  --color-card: oklch(0.985 0.008 92);
+  --color-forest: oklch(0.33 0.058 158);
+  --color-forest-d: oklch(0.27 0.05 158);
+  --color-leaf: oklch(0.62 0.13 142);
+  --color-leaf-d: oklch(0.5 0.12 145);
+  --color-clay: oklch(0.5 0.066 60);
+  --color-clay-l: oklch(0.62 0.06 62);
+  --color-ink: oklch(0.27 0.02 80);
+  --color-soft: oklch(0.43 0.02 80);
+  --color-mute: oklch(0.5 0.018 80);
+  --color-line: oklch(0.88 0.014 88);
+
+  /* Culinary Guild accent (amber) */
+  --color-amber: oklch(0.62 0.15 48);
+  --color-amber-d: oklch(0.5 0.14 46);
+  --color-amber-wash: oklch(0.95 0.03 55);
+
+  /* Elite Fenestration accent (charcoal + red) */
+  --color-accent: oklch(0.56 0.2 27);
+  --color-accent-d: oklch(0.46 0.18 27);
+  --color-char: oklch(0.22 0.006 250);
+
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+
+  --animate-fade-up: fade-up 0.6s ease-out both;
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  body {
+    @apply bg-paper text-ink;
+    font-feature-settings: "kern";
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    @apply bg-leaf text-white;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    letter-spacing: -0.012em;
+    line-height: 1.08;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-leaf);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  /* image placeholder swatch, used only where photography is not yet supplied */
+  .ph-placeholder {
+    background-image: repeating-linear-gradient(
+      135deg,
+      var(--color-paper-2),
+      var(--color-paper-2) 13px,
+      var(--color-card) 13px,
+      var(--color-card) 26px
+    );
+    @apply border border-line text-mute flex items-center justify-center text-center;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 font-sans text-[11.5px] font-semibold tracking-[0.18em] uppercase text-leaf-d;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply inline-block h-[1.5px] w-[22px] bg-leaf;
+  }
+}

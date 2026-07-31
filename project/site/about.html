@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Taheri General Supplies</title>
+<link rel="stylesheet" href="css/tgs.css">
+<style>
+.lead-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding-bottom:20px}
+.lead-wrap .big{font-family:var(--serif);font-size:26px;font-weight:300;line-height:1.42}
+.lead-wrap .big em{font-style:italic;color:var(--leaf-d)}
+.lead-wrap .figs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lead-wrap .figs .ph{aspect-ratio:3/4}
+.lead-wrap .figs .ph:last-child{margin-top:30px}
+.model{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px}
+.mcard .n{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf-d)}
+.mcard h4{font-family:var(--serif);font-size:23px;font-weight:400;margin:12px 0 10px}
+.mcard p{font-size:14.5px;color:var(--soft)}
+.timeline{border-left:2px solid var(--line);padding-left:34px;margin-left:6px}
+.tl{position:relative;padding-bottom:36px}
+.tl:last-child{padding-bottom:0}
+.tl::before{content:"";position:absolute;left:-42px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--leaf);border:3px solid var(--paper)}
+.tl .yr{font-family:var(--serif);font-size:24px;color:var(--forest)}
+.tl h4{font-family:var(--sans);font-weight:600;font-size:16px;margin:4px 0 6px}
+.tl p{color:var(--soft);font-size:14.5px;max-width:60ch}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.vgrid .v{border-top:2px solid var(--leaf);padding-top:18px}
+.vgrid .v h4{font-family:var(--sans);font-weight:600;font-size:16px;margin-bottom:8px}
+.vgrid .v p{font-size:14px;color:var(--soft)}
+.lead-team{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.person .ph{aspect-ratio:1/1;border-radius:14px;margin-bottom:14px}
+.person .nm{font-family:var(--serif);font-size:19px;color:var(--ink)}
+.person .role{font-family:var(--sans);font-size:13px;color:var(--leaf-d)}
+@media(max-width:980px){.lead-wrap{grid-template-columns:1fr;gap:40px}.model,.lead-team{grid-template-columns:1fr 1fr}.vgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.model,.lead-team,.vgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav class="site"><div class="wrap">
+  <a href="index.html"><img class="logo" src="assets/logo-tgs.svg" alt="Taheri General Supplies"></a>
+  <div class="links" id="navlinks">
+    <a href="index.html">Home</a>
+    <a class="act" href="about.html">About</a>
+    <a href="bsi.html">Better Sisal</a>
+    <a href="products.html">Products</a>
+    <a href="culinary.html">Culinary Guild</a>
+    <a href="elite.html">Elite Fenestration</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <a class="btn btn-p" href="contact.html">Enquire now <span class="arrow">→</span></a>
+    <button class="menu-btn" onclick="document.getElementById('navlinks').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</div></nav>
+
+<div class="wrap"><div class="crumb"><a href="index.html">Home</a><span class="sep">/</span>About</div></div>
+<header class="pagehead" data-screen-label="About"><div class="wrap">
+  <div class="ey">About the group</div>
+  <h1>A diversified supplier, built on <em>rigour and responsibility.</em></h1>
+  <p>Taheri General Supplies brings specialist divisions under one accountable group — so the breadth of a trading house comes with the discipline of a manufacturer.</p>
+</div></header>
+
+<!-- lead -->
+<section class="tight"><div class="wrap"><div class="lead-wrap">
+  <div>
+    <div class="ey">Our story</div>
+    <p class="big" style="margin-top:16px">TGS was founded to do one thing well at scale: <em>source responsibly, make to standard, and deliver dependably</em> — across categories most suppliers keep separate.</p>
+    <p style="color:var(--soft);margin-top:16px">What began as a focused supply operation has grown into a group with three specialist divisions: the Better Sisal Initiative, turning East Africa's natural sisal heritage into refined décor; Culinary Guild, supplying premium food products to hotels, resorts and restaurants; and Elite Fenestration, a four-decade architectural systems firm. Different materials, different geographies — one operating standard.</p>
+    <p style="color:var(--soft)">Today we serve procurement teams, architects, developers and hospitality groups who would rather consolidate trusted capability than juggle vendors. The group provides the governance, logistics and single point of contact; each division provides the depth.</p>
+  </div>
+  <div class="figs"><div class="ph imgph" style="background-image:url('https://images.unsplash.com/photo-1638310533874-6c124c012e1d?w=1400&q=80&auto=format&fit=crop')"></div><div class="ph imgph" style="background-image:url('https://images.unsplash.com/photo-1707978932202-751b08324daf?w=1400&q=80&auto=format&fit=crop')"></div></div>
+</div></div></section>
+
+<!-- mission / model -->
+<section class="tight" style="background:var(--paper-2)"><div class="wrap">
+  <div class="shead"><div class="ey">The model</div><h2>How a diversified group stays dependable.</h2></div>
+  <div class="model" style="grid-template-columns:repeat(4,1fr)">
+    <div class="mcard"><div class="n">Parent</div><h4>TGS — the group</h4><p>Owns governance, quality systems, export logistics and the single client relationship. The accountable face across every category we supply.</p></div>
+    <div class="mcard"><div class="n">Division</div><h4>Better Sisal Initiative</h4><p>Sustainable sisal décor crafted by East African artisans — a self-contained design and production world inside the group.</p></div>
+    <div class="mcard"><div class="n">Division</div><h4>Culinary Guild</h4><p>Premium food supply for hospitality kitchens across Zanzibar — dairy, pantry, beverages and frozen goods, delivered reliably.</p></div>
+    <div class="mcard"><div class="n">Division</div><h4>Elite Fenestration</h4><p>Architectural aluminium &amp; glass systems and turnkey contracts — 40 years of engineering credibility.</p></div>
+  </div>
+</div></section>
+
+<!-- values -->
+<section><div class="wrap">
+  <div class="shead"><div class="ey">What we stand for</div><h2>Four commitments, applied everywhere.</h2></div>
+  <div class="vgrid">
+    <div class="v"><h4>Quality first</h4><p>Every product and install held to an audited standard, regardless of division.</p></div>
+    <div class="v"><h4>Responsibly sourced</h4><p>Renewable materials and fair, dignified work built into the supply chain.</p></div>
+    <div class="v"><h4>Globally capable</h4><p>Export documentation, packaging and freight handled to destination.</p></div>
+    <div class="v"><h4>One partnership</h4><p>A single, accountable relationship across multiple categories.</p></div>
+  </div>
+</div></section>
+
+<!-- timeline -->
+<section class="tight" style="background:var(--paper-2)"><div class="wrap">
+  <div class="shead"><div class="ey">Milestones</div><h2>A short history.</h2><p class="pill-note" style="margin-top:14px">Illustrative timeline — to be finalised with verified company dates.</p></div>
+  <div class="timeline">
+    <div class="tl"><div class="yr">1985</div><h4>Architectural roots</h4><p>The fenestration practice that becomes Elite is established, beginning four decades of glass and aluminium expertise.</p></div>
+    <div class="tl"><div class="yr">2016</div><h4>Taheri General Supplies founded</h4><p>TGS is formed as a diversified supply group with responsible sourcing at its core.</p></div>
+    <div class="tl"><div class="yr">2021</div><h4>Better Sisal Initiative launches</h4><p>The group commits to transforming East Africa's sisal heritage into premium, sustainable décor.</p></div>
+    <div class="tl"><div class="yr">2026</div><h4>Culinary Guild launches</h4><p>TGS extends into premium food supply — stocking hotel, resort and restaurant kitchens across Zanzibar.</p></div>
+    <div class="tl"><div class="yr">2026</div><h4>One group, global reach</h4><p>Three divisions, 36 sisal products, 21 fenestration service lines and a growing footprint across markets.</p></div>
+  </div>
+</div></section>
+
+<!-- leadership -->
+<section><div class="wrap">
+  <div class="shead"><div class="ey">Leadership</div><h2>The people accountable for the standard.</h2><p class="pill-note" style="margin-top:14px">Placeholder profiles — to be replaced with real leadership.</p></div>
+  <div class="lead-team">
+    <div class="person"><div class="ph mono"><span>TS</span></div><div class="nm">Name Surname</div><div class="role">Founder &amp; Group Director</div></div>
+    <div class="person"><div class="ph mono"><span>AK</span></div><div class="nm">Name Surname</div><div class="role">Head, Better Sisal Initiative</div></div>
+    <div class="person"><div class="ph mono"><span>FZ</span></div><div class="nm">Name Surname</div><div class="role">Head, Culinary Guild</div></div>
+    <div class="person"><div class="ph mono"><span>RM</span></div><div class="nm">Name Surname</div><div class="role">Head, Elite Fenestration</div></div>
+    <div class="person"><div class="ph mono"><span>NE</span></div><div class="nm">Name Surname</div><div class="role">Director, Exports &amp; Operations</div></div>
+  </div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta-band"><div class="wrap">
+  <div class="ey center" style="color:oklch(0.78 0.12 140);margin-bottom:16px">Work with us</div>
+  <h2>One group. Three specialisms. Endless briefs.</h2>
+  <p>Tell us what you're building and we'll route you to the right division — or both.</p>
+  <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap"><a class="btn btn-leaf" href="contact.html">Get in touch <span class="arrow">→</span></a><a class="btn btn-o" href="bsi.html">Explore Better Sisal</a></div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <div class="top">
+    <div class="bl"><img class="logo" src="assets/logo-tgs.svg" alt="TGS"><p>A diversified, sustainability-led supplier uniting hand-woven sisal décor, premium food supply and architectural fenestration under one accountable group.</p></div>
+    <div><h5>Divisions</h5><ul><li><a href="bsi.html">Better Sisal Initiative</a></li><li><a href="culinary.html">Culinary Guild</a></li><li><a href="elite.html">Elite Fenestration</a></li><li><a href="products.html">All products</a></li></ul></div>
+    <div><h5>Company</h5><ul><li><a href="about.html">About TGS</a></li><li><a href="index.html#sustainability">Sustainability</a></li><li><a href="bsi.html#standards">Standards &amp; Commitments</a></li></ul></div>
+    <div><h5>Connect</h5><ul><li><a href="contact.html">Contact &amp; Export Desk</a></li><li><a href="contact.html">Request a quote</a></li><li><a href="contact.html">Download catalogue</a></li></ul></div>
+  </div>
+  <div class="bot"><div>© 2026 Taheri General Supplies. All rights reserved.</div><div>Hi-fi prototype · Concept 3 — hypothetical figures for demonstration</div></div>
+</div></footer>
+
+<template id="__bundler_thumbnail" data-bg-color="#2b5d40">
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" fill="#2b5d40"/>
+<text x="600" y="420" font-family="Poppins,Arial,sans-serif" font-size="180" font-weight="700" fill="#ffffff" text-anchor="middle">tgs</text>
+</svg></template>
+</body>
+</html>

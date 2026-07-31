@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products — Better Sisal Initiative · TGS</title>
+<link rel="stylesheet" href="css/tgs.css">
+<style>
+.listhead{padding:30px 0 40px;border-bottom:1px solid var(--line)}
+.coll-banner{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;padding:26px 30px;margin-bottom:30px;display:none}
+.coll-banner.show{display:block}
+.coll-banner .nm{font-family:var(--serif);font-size:28px;color:var(--forest)}
+.coll-banner .mn{font-family:var(--sans);font-size:13px;color:var(--leaf-d);font-weight:600;letter-spacing:.04em}
+.coll-banner p{color:var(--soft);font-size:15px;margin-top:8px;max-width:60ch}
+.count{font-family:var(--sans);font-size:13px;color:var(--mute);margin-bottom:22px}
+</style>
+</head>
+<body>
+
+<nav class="site"><div class="wrap">
+  <a href="index.html"><img class="logo" src="assets/logo-tgs.svg" alt="Taheri General Supplies"></a>
+  <div class="links" id="navlinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="bsi.html">Better Sisal</a>
+    <a class="act" href="products.html">Products</a>
+    <a href="culinary.html">Culinary Guild</a>
+    <a href="elite.html">Elite Fenestration</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <a class="btn btn-p" href="contact.html">Enquire now <span class="arrow">→</span></a>
+    <button class="menu-btn" onclick="document.getElementById('navlinks').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</div></nav>
+
+<div class="wrap"><div class="crumb"><a href="index.html">Home</a><span class="sep">/</span><a href="bsi.html">Better Sisal</a><span class="sep">/</span>Products</div></div>
+
+<header class="listhead" data-screen-label="Products"><div class="wrap">
+  <div class="ey">The collection</div>
+  <h1 style="font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.6vw,56px);margin-top:16px">36 hand-woven pieces, <em style="font-style:italic;color:var(--leaf-d)">from earth to light.</em></h1>
+  <p style="color:var(--soft);max-width:60ch;font-size:17px;margin-top:16px">Filter by collection to follow the journey — or browse the whole range. Every piece is 100% natural sisal, hand-woven by East African artisans.</p>
+</div></header>
+
+<section class="tight"><div class="wrap">
+  <div class="coll-banner" id="banner"></div>
+  <div class="filters" id="filters"></div>
+  <div class="count" id="count"></div>
+  <div class="pgrid" id="grid"></div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta-band"><div class="wrap">
+  <div class="ey center" style="color:oklch(0.78 0.12 140);margin-bottom:16px">Specify with us</div>
+  <h2>Found what fits? Let's talk volumes.</h2>
+  <p>Request a quote, ask about custom sizing, or download the full catalogue — our team responds within one business day.</p>
+  <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap"><a class="btn btn-leaf" href="contact.html">Request a quote <span class="arrow">→</span></a><a class="btn btn-o" href="contact.html">Download catalogue</a></div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <div class="top">
+    <div class="bl"><img class="logo" src="assets/logo-tgs.svg" alt="TGS"><p>A diversified, sustainability-led supplier uniting hand-woven sisal décor, premium food supply and architectural fenestration under one accountable group.</p></div>
+    <div><h5>Divisions</h5><ul><li><a href="bsi.html">Better Sisal Initiative</a></li><li><a href="culinary.html">Culinary Guild</a></li><li><a href="elite.html">Elite Fenestration</a></li><li><a href="products.html">All products</a></li></ul></div>
+    <div><h5>Company</h5><ul><li><a href="about.html">About TGS</a></li><li><a href="index.html#sustainability">Sustainability</a></li><li><a href="bsi.html#standards">Standards &amp; Commitments</a></li></ul></div>
+    <div><h5>Connect</h5><ul><li><a href="contact.html">Contact &amp; Export Desk</a></li><li><a href="contact.html">Request a quote</a></li><li><a href="contact.html">Download catalogue</a></li></ul></div>
+  </div>
+  <div class="bot"><div>© 2026 Taheri General Supplies. All rights reserved.</div><div>Hi-fi prototype · Concept 3 — hypothetical figures for demonstration</div></div>
+</div></footer>
+
+<script src="js/products-data.js"></script>
+<script>
+(function(){
+  var grid=document.getElementById('grid'), filters=document.getElementById('filters'),
+      banner=document.getElementById('banner'), count=document.getElementById('count');
+  var colls=window.BSI_COLLECTIONS, prods=window.BSI_PRODUCTS;
+  var params=new URLSearchParams(location.search);
+  var active=params.get('c')||'all';
+
+  // build filter chips
+  var keys=['all'].concat(Object.keys(colls));
+  filters.innerHTML=keys.map(function(k){
+    var label = k==='all' ? 'All products' : colls[k].name+' · '+colls[k].meaning;
+    return '<button class="chip'+(k===active?' on':'')+'" data-k="'+k+'">'+label+'</button>';
+  }).join('');
+
+  function render(){
+    var list = active==='all' ? prods : prods.filter(function(p){return p.c===active;});
+    // banner
+    if(active!=='all'){
+      var c=colls[active];
+      banner.className='coll-banner show';
+      banner.innerHTML='<div class="mn">'+c.meaning.toUpperCase()+'</div><div class="nm">'+c.name+'</div><p>'+c.blurb+' · '+c.type+'</p>';
+    } else { banner.className='coll-banner'; }
+    count.textContent=list.length+(list.length===1?' product':' products');
+    grid.innerHTML=list.map(function(p){
+      return '<a class="pcard" href="product.html?id='+p.id+'">'+
+        '<div class="ph"><span>'+p.name+'</span></div>'+
+        '<div class="pb"><div class="code">'+p.id+' · '+colls[p.c].name+'</div>'+
+        '<div class="nm">'+p.name+'</div>'+
+        '<div class="desc">'+p.form+'</div>'+
+        '<div class="row"><span class="sz">'+p.sizes.join(' · ')+'</span><span class="price">'+p.price+'</span></div>'+
+        '</div></a>';
+    }).join('');
+  }
+
+  filters.addEventListener('click',function(e){
+    var b=e.target.closest('.chip'); if(!b) return;
+    active=b.dataset.k;
+    [].forEach.call(filters.children,function(c){c.classList.toggle('on',c.dataset.k===active);});
+    history.replaceState(null,'', active==='all'?'products.html':'products.html?c='+active);
+    render();
+  });
+  render();
+})();
+</script>
+<template id="__bundler_thumbnail" data-bg-color="#2b5d40">
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" fill="#2b5d40"/>
+<text x="600" y="420" font-family="Poppins,Arial,sans-serif" font-size="180" font-weight="700" fill="#ffffff" text-anchor="middle">tgs</text>
+</svg></template>
+</body>
+</html>
